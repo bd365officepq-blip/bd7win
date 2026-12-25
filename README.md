@@ -1,13 +1,14 @@
-# BD7WIN — Sports & Business Management Platform
+# ArenaPulse BD — Sports Information Platform
 
-A Bengali-first, responsive sports information website with an Express API and an API-key-protected content admin area.
+ArenaPulse BD is a Bengali-first, responsive sports information website for cricket, football and other sports.
 
-## Scope
-- Sports news and editorial content
-- Public fixture information
-- Admin summary and article publishing/deletion API
-- Responsive React interface
-- No betting, wagering, deposits, payouts, or gambling features
+## Features
+- Responsive home page and sports news cards
+- News and editorial content in Bengali
+- Published fixture information (no fabricated live scores)
+- Admin dashboard protected by a server-side API key
+- Express REST API and React/Vite frontend
+- No betting, wagering, deposits, payouts, gambling or cash-prize mechanics
 
 ## Requirements
 - Node.js 18+
@@ -20,7 +21,7 @@ A Bengali-first, responsive sports information website with an Express API and a
 4. Start both apps: `npm run dev`
 5. Open `http://localhost:5173`
 
-API runs on port 4000. In production, build the frontend with `npm run build` and serve the `dist` directory using a static host or reverse proxy.
+API runs on port 4000.
 
 ## API
 - `GET /api/health`
