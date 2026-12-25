@@ -29,7 +29,7 @@ function adminOnly(req, res, next) {
   next();
 }
 
-app.get("/api/health", (_req, res) => res.json({ status: "ok", service: "BD7WIN API" }));
+app.get("/api/health", (_req, res) => res.json({ status: "ok", service: "ArenaPulse BD API" }));
 app.get("/api/articles", (_req, res) => res.json(articles.filter(a => a.published)));
 app.get("/api/fixtures", (_req, res) => res.json(fixtures));
 app.get("/api/admin/summary", adminOnly, (_req, res) => res.json({
@@ -54,4 +54,4 @@ app.delete("/api/admin/articles/:id", adminOnly, (req, res) => {
   res.status(204).end();
 });
 app.use("/api", (_req, res) => res.status(404).json({ error: "API route পাওয়া যায়নি" }));
-app.listen(PORT, () => console.log(`BD7WIN API listening on :${PORT}`));
+app.listen(PORT, () => console.log(`ArenaPulse BD API listening on :${PORT}`));
